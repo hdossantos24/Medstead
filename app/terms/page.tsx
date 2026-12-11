@@ -22,9 +22,20 @@ export default function TermsPage() {
           Customs support is documentation help only. We are not a licensed customs broker.
         </p>
         <p>
-          Drone medical delivery, BloomDock, and telehealth are programs in development. They are
-          not live services, they cannot be booked on this site, and we do not claim FAA approval or
-          Part 135 authority.
+          A drone medical-delivery program is in development. It is not a live delivery service and
+          does not hold FAA authorization for commercial drone delivery.
+        </p>
+        <p>
+          BloomDock and telehealth are programs in development. They are not live services and they
+          cannot be booked on this site.
+        </p>
+        <p>
+          MedStead Group arranges transport through third-party licensed carriers and is not an
+          air carrier.
+        </p>
+        <p>
+          Shippers are responsible for accurate declarations and for any permits that regulated
+          items need (prescription drugs, hazardous materials). We may refuse any shipment.
         </p>
         <p>
           Questions: <a className="font-medium text-brand-blue hover:underline" href={`mailto:${CONTACT_ORDERS}`}>{CONTACT_ORDERS}</a>

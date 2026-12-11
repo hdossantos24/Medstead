@@ -85,7 +85,7 @@ export const SERVICES = [
     window: "Not a live service",
     icon: "plane" as const,
     blurb:
-      "A drone medical-delivery program is in development. This is not a live delivery service, and we do not claim FAA approval or Part 135 authority.",
+      "A drone medical-delivery program is in development. It is not a live delivery service and does not hold FAA authorization for commercial drone delivery.",
   },
   {
     id: "BLOOMDOCK_DEV",

@@ -111,7 +111,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>© {new Date().getFullYear()} MedStead Group. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} MEDSTEAD LLC. All rights reserved.</p>
           <p className="font-semibold tracking-[0.18em]">{TAGLINE}</p>
         </div>
       </div>
