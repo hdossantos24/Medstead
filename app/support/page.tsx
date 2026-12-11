@@ -9,7 +9,7 @@ export default function SupportPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-forest-700">Support</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight text-navy-950">Talk to orders</h1>
       <p className="mt-4 text-navy-800/70">
-        This storefront takes booking requests. The company marketing site is a door, not checkout.
+        This MedStead storefront takes medical logistics and freight booking requests. The company marketing site is a door, not checkout.
         Email the desk for exceptions, customs questions, or a shipment that is not in the form.
       </p>
       <Card className="mt-8 p-6">

@@ -1,7 +1,7 @@
 {
   "name": "MedStead",
   "short_name": "MedStead",
-  "description": "Book and track MedStead freight. FASTER ACCESS. BETTER CARE.",
+  "description": "Book and track MedStead medical logistics and freight. FASTER ACCESS. BETTER CARE.",
   "start_url": "https://www.medsteadtransport.com",
   "scope": "/",
   "display": "standalone",

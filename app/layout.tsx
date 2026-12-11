@@ -8,11 +8,26 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   title: {
-    default: "MedStead — Book freight",
+    default: "MedStead — Medical logistics and freight",
     template: "%s · MedStead",
   },
   description:
-    "Book Express Air, Standard Sea, and hard-to-reach medical transport. Invoice / pay later. Track from Fort Lauderdale to destination.",
+    "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+  metadataBase: new URL("https://www.medsteadtransport.com"),
+  openGraph: {
+    title: "MedStead — Medical logistics and freight",
+    description:
+      "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+    url: "https://www.medsteadtransport.com",
+    siteName: "MedStead",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "MedStead — Medical logistics and freight",
+    description:
+      "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+  },
   icons: {
     icon: "/favicon.png",
     apple: "/apple-touch-icon.png",

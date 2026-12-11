@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTACT_ORDERS, TAGLINE, WAREHOUSE } from "@/lib/constants";
+import { BRAND_LINE, CONTACT_ORDERS, TAGLINE, WAREHOUSE } from "@/lib/constants";
 import { Logo } from "./logo";
 
 export function Footer() {
@@ -11,9 +11,10 @@ export function Footer() {
             <Logo href="/" size="footer" />
           </div>
           <p className="mt-4 text-sm leading-6 text-white/70">
-            Trusted partner for Bahamas freight and medical cargo to hard-to-reach destinations.
-            Public brand is MedStead.
+            Trusted partner for medical logistics, Bahamas freight, and medical cargo to
+            hard-to-reach destinations.
           </p>
+          <p className="mt-2 text-sm text-white/70">{BRAND_LINE}</p>
           <p className="mt-4 text-sm text-white/70">
             Email:{" "}
             <a className="font-semibold text-brand-green-light hover:underline" href={`mailto:${CONTACT_ORDERS}`}>
@@ -56,6 +57,21 @@ export function Footer() {
                 Hard-to-reach medical transport
               </Link>
             </li>
+            <li>
+              <Link href="/services" className="hover:text-brand-green-light">
+                Drone medical delivery (in development)
+              </Link>
+            </li>
+            <li>
+              <Link href="/services" className="hover:text-brand-green-light">
+                BloomDock (in development)
+              </Link>
+            </li>
+            <li>
+              <Link href="/services" className="hover:text-brand-green-light">
+                Telehealth (in development)
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -82,6 +98,11 @@ export function Footer() {
                 Support
               </Link>
             </li>
+            <li>
+              <Link href="/terms" className="hover:text-brand-green-light">
+                Terms
+              </Link>
+            </li>
           </ul>
           <p className="mt-6 text-xs leading-5 text-white/55">
             Your US address: {WAREHOUSE.line}
@@ -90,7 +111,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>© {new Date().getFullYear()} MedStead. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} MEDSTEAD LLC. All rights reserved.</p>
           <p className="font-semibold tracking-[0.18em]">{TAGLINE}</p>
         </div>
       </div>
