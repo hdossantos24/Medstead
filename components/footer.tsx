@@ -12,7 +12,7 @@ export function Footer() {
           </div>
           <p className="mt-4 text-sm leading-6 text-white/70">
             Trusted partner for medical logistics, Bahamas freight, and medical cargo to
-            hard-to-reach destinations. Public company name is MedStead Group.
+            hard-to-reach destinations.
           </p>
           <p className="mt-2 text-sm text-white/70">{BRAND_LINE}</p>
           <p className="mt-4 text-sm text-white/70">
