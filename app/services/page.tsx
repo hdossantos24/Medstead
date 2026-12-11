@@ -11,7 +11,7 @@ export default function ServicesPage() {
       <h1 className="mt-3 text-4xl font-semibold tracking-tight text-navy-950">Services</h1>
       <p className="mt-4 max-w-2xl text-navy-800/70">
         Bahamas freight is a live product — Express Air, Standard Sea, Freeport &amp; Nassau pickup —
-        and hard-to-reach medical logistics uses the same booking desk. MedStead Group is also
+        and hard-to-reach medical logistics uses the same booking desk. MedStead is also
         developing drone medical delivery, the BloomDock hub-and-pad network, and telehealth.
         Those programs are not live services and cannot be booked as such on this site.
       </p>

@@ -31,7 +31,7 @@ export default function HomePage() {
             <p className="mt-6 max-w-xl text-lg leading-8 text-white/75">
               Send packages to our Fort Lauderdale warehouse and we forward them — Express Air,
               Standard Sea, Freeport &amp; Nassau pickup, and customs support included. Bahamas
-              freight and hard-to-reach medical logistics are live products. MedStead Group is also
+              freight and hard-to-reach medical logistics are live products. MedStead is also
               building drone medical delivery and the BloomDock hub-and-pad network; those programs
               are in development and are not a live delivery service.
             </p>
@@ -46,7 +46,7 @@ export default function HomePage() {
           </div>
           <div className="rounded-3xl bg-white p-8 text-navy-950 shadow-card">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/medstead-logo.png" alt="MedStead Group" className="mx-auto h-52 w-auto sm:h-60" />
+            <img src="/medstead-logo.png" alt="MedStead" className="mx-auto h-52 w-auto sm:h-60" />
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <div className="rounded-xl bg-slate-50 px-4 py-3">
                 <p className="text-xs font-semibold uppercase tracking-[0.14em] text-forest-700">

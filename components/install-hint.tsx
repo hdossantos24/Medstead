@@ -65,8 +65,8 @@ export function InstallHint() {
             {isIos
               ? "On iPhone/iPad: tap Share → Add to Home Screen for the full-screen logistics app."
               : deferred
-                ? "Install the MedStead Group app on this device for faster book & track."
-                : "Add MedStead Group to your Home Screen / Install for a standalone logistics app."}
+                ? "Install the MedStead app on this device for faster book & track."
+                : "Add MedStead to your Home Screen / Install for a standalone logistics app."}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">

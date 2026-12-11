@@ -8,37 +8,37 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   title: {
-    default: "MedStead Group — Medical logistics and freight",
-    template: "%s · MedStead Group",
+    default: "MedStead — Medical logistics and freight",
+    template: "%s · MedStead",
   },
   description:
-    "Book medical logistics and freight with MedStead Group: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+    "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
   metadataBase: new URL("https://www.medsteadtransport.com"),
   openGraph: {
-    title: "MedStead Group — Medical logistics and freight",
+    title: "MedStead — Medical logistics and freight",
     description:
-      "Book medical logistics and freight with MedStead Group: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+      "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
     url: "https://www.medsteadtransport.com",
-    siteName: "MedStead Group",
+    siteName: "MedStead",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "MedStead Group — Medical logistics and freight",
+    title: "MedStead — Medical logistics and freight",
     description:
-      "Book medical logistics and freight with MedStead Group: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
+      "Book medical logistics and freight with MedStead: Express Air, Standard Sea, and hard-to-reach medical cargo from Fort Lauderdale. Invoice / pay later. Drone medical delivery is in development.",
   },
   icons: {
     icon: "/favicon.png",
     apple: "/apple-touch-icon.png",
   },
   manifest: "/manifest.json",
-  applicationName: "MedStead Group",
+  applicationName: "MedStead",
   themeColor: "#060F22",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "MedStead Group",
+    title: "MedStead",
   },
   other: {
     "mobile-web-app-capable": "yes",

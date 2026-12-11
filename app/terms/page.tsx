@@ -30,7 +30,7 @@ export default function TermsPage() {
           cannot be booked on this site.
         </p>
         <p>
-          MedStead Group arranges transport through third-party licensed carriers and is not an
+          MedStead arranges transport through third-party licensed carriers and is not an
           air carrier.
         </p>
         <p>

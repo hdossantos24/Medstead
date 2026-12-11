@@ -13,7 +13,7 @@ export function Logo({
   const img = (
     // Official lockup — white artwork, keep on a light chip when the chrome is navy.
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={src} alt="MedStead Group" className={`w-auto ${height}`} />
+    <img src={src} alt="MedStead" className={`w-auto ${height}`} />
   );
 
   if (!href) return img;
