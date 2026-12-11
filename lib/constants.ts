@@ -1,4 +1,6 @@
-export const BRAND = "MedStead";
+export const BRAND = "MedStead Group";
+export const BRAND_LINE = "MedStead Group is a brand of MEDSTEAD LLC.";
+export const BOOK_URL_WWW = "https://www.medsteadtransport.com/book";
 export const TAGLINE = "FASTER ACCESS. BETTER CARE.";
 export const CONTACT_ORDERS = "Orders@medsteadgroup.com";
 export const SITE_HOST = "medsteadtransport.com";
@@ -74,6 +76,36 @@ export const SERVICES = [
     window: "Medical cargo",
     icon: "cross" as const,
     blurb: "Medical freight to destinations other carriers struggle to finish. Not a drug catalog.",
+  },
+  {
+    id: "DRONE_DEV",
+    title: "Drone medical delivery",
+    badge: "In development",
+    badgeTone: "blue" as const,
+    window: "Not a live service",
+    icon: "plane" as const,
+    blurb:
+      "A drone medical-delivery program is in development. This is not a live delivery service, and we do not claim FAA approval or Part 135 authority.",
+  },
+  {
+    id: "BLOOMDOCK_DEV",
+    title: "BloomDock",
+    badge: "In development",
+    badgeTone: "blue" as const,
+    window: "Hub and pad network",
+    icon: "pin" as const,
+    blurb:
+      "BloomDock is our planned hub and pad network for medical logistics. It is in development. This site does not publish specs.",
+  },
+  {
+    id: "TELEHEALTH_DEV",
+    title: "Telehealth",
+    badge: "In development",
+    badgeTone: "blue" as const,
+    window: "Care access",
+    icon: "cross" as const,
+    blurb:
+      "MedStead Group supports telehealth as part of how care reaches patients. This store books freight and medical logistics only. It is not a clinic, pharmacy, or drug catalog.",
   },
 ] as const;
 
@@ -204,6 +236,6 @@ export const HOW_IT_WORKS = [
   {
     step: "04",
     title: "We deliver",
-    body: "MedStead forwards the shipment. Track it here. Ops emails an invoice you can pay later.",
+    body: "MedStead Group forwards the shipment. Track it here. Ops emails an invoice you can pay later.",
   },
 ];

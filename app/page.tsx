@@ -4,6 +4,7 @@ import { CopyAddress } from "@/components/copy-address";
 import { Icon } from "@/components/icons";
 import { Badge, Button, Card } from "@/components/ui";
 import {
+  BOOK_URL_WWW,
   CONTACT_ORDERS,
   HOW_IT_WORKS,
   SERVICES,
@@ -22,7 +23,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <p className="text-sm font-semibold text-brand-green-light">
-              Now accepting shipments — Freeport, Nassau, and hard-to-reach destinations.
+              Now accepting medical logistics and freight shipments — Freeport, Nassau, and hard-to-reach destinations.
             </p>
             <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl">
               Ship medical cargo <span className="text-brand-green-light">Faster.</span>
@@ -30,20 +31,22 @@ export default function HomePage() {
             <p className="mt-6 max-w-xl text-lg leading-8 text-white/75">
               Send packages to our Fort Lauderdale warehouse and we forward them — Express Air,
               Standard Sea, Freeport &amp; Nassau pickup, and customs support included. Bahamas
-              freight is a live product. Hard-to-reach medical transport is too.
+              freight and hard-to-reach medical logistics are live products. MedStead Group is also
+              building drone medical delivery and the BloomDock hub-and-pad network; those programs
+              are in development and are not a live delivery service.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Button href="/book" variant="green">
+              <Button href={BOOK_URL_WWW} variant="green">
                 Get Started Free
               </Button>
-              <Button href="/book" variant="blue">
+              <Button href={BOOK_URL_WWW} variant="blue">
                 Get a Quote
               </Button>
             </div>
           </div>
           <div className="rounded-3xl bg-white p-8 text-navy-950 shadow-card">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/medstead-logo.png" alt="MedStead Transport" className="mx-auto h-52 w-auto sm:h-60" />
+            <img src="/medstead-logo.png" alt="MedStead Group" className="mx-auto h-52 w-auto sm:h-60" />
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <div className="rounded-xl bg-slate-50 px-4 py-3">
                 <p className="text-xs font-semibold uppercase tracking-[0.14em] text-forest-700">
@@ -79,8 +82,9 @@ export default function HomePage() {
         </h2>
         <div className="mx-auto mt-2 h-1 w-16 rounded-full bg-brand-green" />
         <p className="mx-auto mt-4 max-w-2xl text-center text-navy-800/70">
-          Everything you need to ship from the US to the Bahamas and other hard-to-reach
-          destinations — all in one place.
+          Medical logistics and freight from the US to the Bahamas and other hard-to-reach
+          destinations — with drone medical delivery, BloomDock, and telehealth programs in
+          development.
         </p>
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s) => (
@@ -151,11 +155,13 @@ export default function HomePage() {
             Medicine and supplies to communities other networks leave behind.
           </h2>
           <p className="mt-4 max-w-2xl text-white/70">
-            This is a freight product, not a pharmacy. There is no drug catalog on this site. Book
-            medical cargo the same way you book Bahamas freight. {TAGLINE}
+            This store books medical logistics and freight, not a pharmacy. There is no drug catalog
+            on this site. Book medical cargo the same way you book Bahamas freight. Drone medical
+            delivery and BloomDock are in development and are not offered as a live service on this
+            form. {TAGLINE}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button href="/book" variant="green">
+            <Button href={BOOK_URL_WWW} variant="green">
               Book medical cargo
             </Button>
             <Link href={`mailto:${CONTACT_ORDERS}`} className="inline-flex min-h-tap items-center text-sm font-semibold text-white/80 hover:text-white">

@@ -21,8 +21,8 @@ export default async function OpsPage() {
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-forest-700">Internal</p>
         <h1 className="mt-3 text-3xl font-semibold text-navy-950">Ops desk</h1>
         <p className="mt-3 text-sm text-navy-800/70">
-          Freight orders and flight ops in one hive. Update tracking, issue invoices, mark wire/cash
-          paid, and run trips without leaving this app.
+          Staff sign-in for freight and medical-logistics orders. Update tracking, issue invoices, and
+          mark wire/cash paid in this app.
         </p>
         <div className="mt-6">
           <OpsLogin />

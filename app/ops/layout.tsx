@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Logo } from "@/components/logo";
 import { OpsBottomNav } from "@/components/ops-nav";
 import { OpsLogout } from "@/components/ops-desk";
 import { getOpsActor } from "@/lib/auth";
+
+export const metadata: Metadata = {
+  robots: { index: false, follow: false },
+};
 
 export default async function OpsLayout({ children }: { children: React.ReactNode }) {
   const actor = await getOpsActor();
